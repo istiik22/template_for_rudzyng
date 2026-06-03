@@ -1,0 +1,7 @@
+echo "Library/" >> .gitignore
+echo "Temp/" >> .gitignore
+echo "Logs/" >> .gitignore
+echo "obj/" >> .gitignore
+echo ".utmp/" >> .gitignore
+echo ".vs/" >> .gitignore
+echo "UserSettings/" >> .gitignore

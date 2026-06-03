@@ -1,0 +1,12 @@
+Library/
+Temp/
+Logs/
+obj/
+.utmp/
+.vs/
+UserSettings/
+*.apk
+*.sln
+*.csproj
+ARColoringBook_BurstDebugInformation_DoNotShip/
+desktop.ini
